@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this version of the manuscript and its accompanying replay."
+title: "Join-irreducibles of the corner-sum Latin lattice"
+authors:
+  - name: "DannyExperiments"
+version: "1.0.0"
+doi: "10.5281/zenodo.24636597"
+keywords:
+  - corner-sum hypermatrices
+  - join-irreducible elements
+  - Latin squares
+  - Bruhat order
+  - distributive lattices
+  - difference constraints
+repository-code: "https://github.com/DannyExperiments/corner-sum-latin-join-irreducibles"
+date-released: 2026-11-29

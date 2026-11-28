@@ -1,0 +1,42 @@
+{
+  "domain": "all positive orders, fixed labelled axes",
+  "order": "reverse entrywise",
+  "lower_height": "inclusive",
+  "upper_height": "exclusive",
+  "axis_orders": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "positive_cost": "min(a,b)",
+  "negative_signed_cost": "max(0,a+b-n)",
+  "clip": "numerical maximum",
+  "marks": "one legal numerical unit increase"
+}

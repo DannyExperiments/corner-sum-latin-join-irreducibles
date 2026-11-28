@@ -1,0 +1,2 @@
+'CornerSum.boundaryRoute' depends on axioms: [propext, Quot.sound]
+'CornerSum.strictImprovement' depends on axioms: [propext, Quot.sound]

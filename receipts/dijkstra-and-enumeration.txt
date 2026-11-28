@@ -1,0 +1,7 @@
+n=1 lattice=1 distinct_pairs=0
+n=2 lattice=2 distinct_pairs=1
+n=3 lattice=35 distinct_pairs=8
+n=4 lattice=62858 distinct_pairs=36
+n=5 lattice=distance-only distinct_pairs=112
+n=6 lattice=distance-only distinct_pairs=283
+n=7 lattice=distance-only distinct_pairs=616
